@@ -1,0 +1,16 @@
+{
+  "name": "mascotas-virtuales-api",
+  "version": "1.0.0",
+  "description": "Monorepo de API REST de mascotas virtuales con backend Express/MongoDB y frontend React + Vite",
+  "scripts": {
+    "start": "concurrently \"npm run back\" \"npm run front\"",
+    "back": "cd Back && npm run dev",
+    "front": "cd Front && npm run dev",
+    "install:all": "npm install && cd Back && npm install && cd ../Front && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["mascotas", "api", "express", "react", "mongodb"],
+  "license": "MIT"
+}
